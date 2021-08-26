@@ -35,7 +35,7 @@
 | updated_at  |  datetime | null: false              |
 - indexed at:
     - ```id```
-    - ```[user_id, note_id], unique: true``` (note_id is associated with ONE user_id)
+    - ```[user_id, note_id], unique: true``` (a note is associated with one user)
 
 ### ```notebooks```
 | column name | data type | details                  |
@@ -57,7 +57,7 @@
 | updated_at  |  datetime | null: false              |
 - indexed at:
     - ```id```
-    - ```[user_id, notebook_id], unique: true``` (notebook_id is associated with ONE user_id)
+    - ```[user_id, notebook_id], unique: true``` (a notebook is associated with one user)
 
 ### ```notebook_notes``` (Join table)
 | column name | data type | details                  |
@@ -69,7 +69,7 @@
 | updated_at  |  datetime | null: false              |
 - indexed at:
     - ```id```
-    - ```[notebook_id, note_id], unique: true``` (note_id is associated with ONE notebook_id)
+    - ```[notebook_id, note_id], unique: true``` (a notebook is associated with one notebook_id)
 
 ### ```tags```
 | column name | data type | details                  |
@@ -80,7 +80,7 @@
 | created_at  |  datetime | null: false              |
 | updated_at  |  datetime | null: false              |
     - ```id```
-    - ```[author_id, name], unique: true``` (name is associated with ONE author_id)
+    - ```[author_id, name], unique: true``` (a tag name is associated with one user(author))
 
 ### ```note_tags``` (Join table)
 | column name | data type | details                  |
