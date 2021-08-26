@@ -79,6 +79,7 @@
 | name        |   string  | null: false              |
 | created_at  |  datetime | null: false              |
 | updated_at  |  datetime | null: false              |
+- indexed at:
     - ```id```
     - ```[author_id, name], unique: true``` (a tag name is associated with one user(author))
 
@@ -90,5 +91,6 @@
 | note_id     |  integer  | foreign key, null: false |
 | created_at  |  datetime | null: false              |
 | updated_at  |  datetime | null: false              |
+- indexed at:
     - ```id```
     - ```[note_id, tag_id], unique: true``` (a note shouldn't have more than one unique tag)
