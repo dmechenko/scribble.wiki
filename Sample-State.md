@@ -43,15 +43,18 @@
         notebooks: {
             1: {
                 id: 1,
-                title: 'app-academy'
+                title: 'app-academy',
+                author_id: 1
             },
             2: {
                 id: 2,
-                title: 'recipe ideas'
+                title: 'recipe ideas',
+                author_id: 1
             },
             3: {
                 id: 3,
-                title: 'ideas for an app'
+                title: 'ideas for an app',
+                author_id: 1
             }
         },
         tags: {
