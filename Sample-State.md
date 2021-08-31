@@ -60,15 +60,18 @@
         tags: {
             1: {
                 id: 1,
-                name: 'important!'
+                name: 'important!',
+                author_id: 1
             },
             2: {
                 id: 2,
-                name: 'gift ideas'
+                name: 'gift ideas',
+                author_id: 1
             }, 
             3: {
                 id: 3,
-                name: 'study'
+                name: 'study',
+                author_id: 1
             }
         },
         note_tags: {
