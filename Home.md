@@ -4,4 +4,4 @@ Welcome to the scribble wiki!
 - [Schema](https://github.com/dmechenko/scribble/wiki/PostgreSQL-Database-Schema)
 - [Backend Routes](https://github.com/dmechenko/scribble/wiki/Backend-Routes)
 - [Sample State](https://github.com/dmechenko/scribble/wiki/Sample-State)
-- [Frontend Routes] (https://github.com/dmechenko/scribble/wiki/Frontend-Routes)
+- [Frontend Routes](https://github.com/dmechenko/scribble/wiki/Frontend-Routes)
