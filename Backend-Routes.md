@@ -47,9 +47,3 @@
     - ```/api/tags/:id``` - lets a user update a tag.
 - ```DELETE```
     - ```/api/tags/:id``` - lets a user delete a tag.
-
-## note_tags 
-- ```GET```
-    - ```/api/note_tags``` - returns all note/tag relationships.
-- ```POST```
-    - ```/api/note_tags``` - lets a user create a note/tag relationship.
