@@ -19,7 +19,7 @@
 |-------------|:---------:|--------------------------|
 | id          |  integer  | primary key, null: false |
 | title       |   string  | null: false              |
-| body        |   string  |                          |
+| body        |   text    |                          |
 | author_id   |  integer  | foreign key, null: false |
 | notebook_id |  integer  | foreign key              |
 | created_at  |  datetime | null: false              |
