@@ -48,14 +48,8 @@
 - ```DELETE```
     - ```/api/tags/:id``` - lets a user delete a tag.
 
-## note_tags //not sure if join table needed???
+## note_tags 
 - ```GET```
     - ```/api/note_tags``` - returns all note/tag relationships.
 - ```POST```
     - ```/api/note_tags``` - lets a user create a note/tag relationship.
-
-## user_notes //not sure if join table needed???
-
-## user_notebooks //not sure if join table needed???
-
-## notebook_notes //not sure if join table needed???
