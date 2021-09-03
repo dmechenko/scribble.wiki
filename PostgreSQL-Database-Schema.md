@@ -3,14 +3,13 @@
 |-----------------|:---------:|--------------------------|
 | id              |  integer  | primary key, null: false |
 | email           |   string  | unique, null: false      |
-| u̶s̶e̶r̶n̶a̶m̶e̶        |   string  | unique, null: false      |
+| username        |   string  |                          |
 | password_digest |   string  | null: false              |
 | session_token   |   string  | unique, null: false      |
 | created_at      |  datetime | null: false              |
 | updated_at      |  datetime | null: false              |
 - indexed at:
     - ```id```
-    - ```username, unique: true```
     - ```email, unique: true```
     - ```session_token, unique: true```
 
