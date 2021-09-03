@@ -45,3 +45,6 @@ Evernote's next competitor is here! Welcome to scribble. In this app, users will
 
 ## 7. Production READme. (0.5 Days)
 
+## Bonus Features
+- Users will be able to save files such as images, documents, and audio files to their notes.
+
