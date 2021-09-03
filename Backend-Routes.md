@@ -2,6 +2,8 @@
 - ```GET```
     - ```/StaticPagesController#root```
 
+## API Endpoints
+
 ## session
 - ```POST```
     - ```/api/session``` - log in.
@@ -17,7 +19,7 @@
 - ```GET```
     - ```/api/notes``` - returns all of a user's notes.
     - ```/api/notes/:id``` - returns a particular note from a user based on id.
-    - ```/api/notes/:tag_id``` - returns all notes from a user based on it's tag_id and note_id relationship.
+    - ```/api/notes/:tag_id``` - returns all notes from a user based on a filtered search by tags.
 - ```POST```
     - ```/api/notes``` - lets a user create a new note.
 - ```PATCH```
