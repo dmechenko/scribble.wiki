@@ -15,6 +15,8 @@
                 id: 1,
                 title: 'my first note!',
                 body: 'wow this is so exciting',
+                authorId: 1,
+                notebookId: 1,
                 // a note doesn't necessarily have to belong to a notebook
                 lastUpdate: '8-29-21 9:05AM'
             },
@@ -22,6 +24,7 @@
                 id: 2,
                 title: 'shakshuka recipe',
                 body: 'just a load of garlic',
+                authorId: 1,
                 notebookId: 2,
                 lastUpdate: '8-29-21 9:06AM'
             },
@@ -29,6 +32,7 @@
                 id: 3,
                 title: 'React Study Guide',
                 body: '...study notes...',
+                authorId: 1,
                 notebookId: 1,
                 lastUpdate: '8-30-21 6:15PM'
             },
@@ -36,6 +40,7 @@
                 id: 4,
                 title: 'FSP Ideas',
                 body: '...link to docs, vids, etc...',
+                authorId: 1,
                 notebookId: 1,
                 lastUpdate: '9-3-21 8:22PM'
             }
