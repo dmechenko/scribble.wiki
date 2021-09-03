@@ -13,10 +13,12 @@
             - ```LogInForm```
             - ```SignUpForm```
 
-## Logged In (I KNOW ITS THE SAME THING 5 TIMES BUT IT MAKES SENSE????)
+## Logged In 
 - ```/notebooks```
-    - ```NotebookForm``` - create/edit notebook
-    - ```NotebookIndex``` - shows all notebooks
+    - ```NotebookFormContainer```
+        - ```NotebookForm``` - create/edit notebook
+    - ```NotebookIndexContainer```
+        - ```NotebookIndex``` - shows all notebooks
 
 - ```/notebooks/:notebookId```
     - ```NotebookShow``` 
@@ -30,6 +32,7 @@
         - ```NoteIndex``` - shows all notes within notebook
             - ```NoteList```
                 - ```NoteListItem``` - single interactable note
+- ```/notes/:note_id```
     - ```NoteEditorContainer```
         - ```NoteEditor```
 
