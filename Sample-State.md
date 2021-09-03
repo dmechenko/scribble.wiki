@@ -44,7 +44,7 @@
             1: {
                 id: 1,
                 title: 'app-academy',
-                c: 1
+                authorId: 1
             },
             2: {
                 id: 2,
