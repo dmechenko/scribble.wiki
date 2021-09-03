@@ -16,84 +16,84 @@
                 title: 'my first note!',
                 body: 'wow this is so exciting',
                 // a note doesn't necessarily have to belong to a notebook
-                last_update: '8-29-21 9:05AM'
+                lastUpdate: '8-29-21 9:05AM'
             },
             2: {
                 id: 2,
                 title: 'shakshuka recipe',
                 body: 'just a load of garlic',
-                notebook_id: 2,
-                last_update: '8-29-21 9:06AM'
+                notebookId: 2,
+                lastUpdate: '8-29-21 9:06AM'
             },
             3: {
                 id: 3,
                 title: 'React Study Guide',
                 body: '...study notes...',
-                notebook_id: 1,
-                last_update: '8-30-21 6:15PM'
+                notebookId: 1,
+                lastUpdate: '8-30-21 6:15PM'
             },
             4: {
                 id: 4,
                 title: 'FSP Ideas',
                 body: '...link to docs, vids, etc...',
-                notebook_id: 1,
-                last_update: '9-3-21 8:22PM'
+                notebookId: 1,
+                lastUpdate: '9-3-21 8:22PM'
             }
         },
         notebooks: {
             1: {
                 id: 1,
                 title: 'app-academy',
-                author_id: 1
+                c: 1
             },
             2: {
                 id: 2,
                 title: 'recipe ideas',
-                author_id: 1
+                authorId: 1
             },
             3: {
                 id: 3,
                 title: 'ideas for an app',
-                author_id: 1
+                authorId: 1
             }
         },
         tags: {
             1: {
                 id: 1,
                 name: 'important!',
-                author_id: 1
+                authorId: 1
             },
             2: {
                 id: 2,
                 name: 'gift ideas',
-                author_id: 1
+                authorId: 1
             }, 
             3: {
                 id: 3,
                 name: 'study',
-                author_id: 1
+                authorId: 1
             }
         },
-        note_tags: {
+        noteTags: {
             1: {
                 id: 1,
-                tag_id: 1,
-                note_id: 1
+                tagId: 1,
+                noteId: 1
             },
             2: {
                 id: 2,
-                tag_id: 1,
-                note_id: 2
+                tagId: 1,
+                noteId: 2
             },
             3: {
                 id: 3,
-                tag_id: 3,
-                note_id: 3
+                tagId: 3,
+                noteId: 3
             },
             4: {
                 id: 4,
-                tag_id: 3,
-                note_id: 4
+                tagId: 3,
+                noteId: 4
             }
         }
     },
