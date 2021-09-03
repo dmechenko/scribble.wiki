@@ -2,7 +2,7 @@
 - ```GET```
     - ```/StaticPagesController#root```
 
-## API Endpoints
+## API Endpoints:
 
 ## session
 - ```POST```
